@@ -20,8 +20,9 @@ jobs:
         lockfile: [package-lock.json, pnpm-lock.yaml]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: lucasschiavo95/npm-guard@v0.5.19
+      - uses: lucasschiavo95/npm-guard@v0.5.20
         with:
           lockfile: ${{ matrix.lockfile }}
           fail-on: alto # ou "medio"; use "none" para só comentar
+          min-age: 3 # versões publicadas há menos de 3 dias reprovam (quarentena)
           lang: pt

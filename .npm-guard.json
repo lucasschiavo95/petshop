@@ -1,0 +1,58 @@
+{
+  "allow": {
+    "@prisma/client": [
+      "6.19.2"
+    ],
+    "next": [
+      "15.4.6"
+    ],
+    "prisma": [
+      "6.19.2"
+    ],
+    "@napi-rs/wasm-runtime": [
+      "0.2.12"
+    ],
+    "prettier": [
+      "3.8.1"
+    ],
+    "typescript": [
+      "5.9.2"
+    ],
+    "@prisma/fetch-engine": [
+      "6.19.2"
+    ],
+    "@tailwindcss/oxide": [
+      "4.1.13"
+    ],
+    "giget": [
+      "2.0.0"
+    ],
+    "napi-postinstall": [
+      "0.3.3"
+    ],
+    "@prisma/engines": [
+      "6.19.2"
+    ],
+    "lefthook": [
+      "1.13.6"
+    ],
+    "node-fetch-native": [
+      "1.6.7"
+    ],
+    "sharp": [
+      "0.34.4"
+    ],
+    "unrs-resolver": [
+      "1.11.1"
+    ],
+    "core-js-pure": [
+      "3.49.0"
+    ],
+    "@prisma/get-platform": [
+      "6.19.2"
+    ],
+    "@emnapi/core": [
+      "1.5.0"
+    ]
+  }
+}
